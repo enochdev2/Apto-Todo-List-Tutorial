@@ -1,0 +1,16 @@
+[package]
+name = "todo-list"
+version = "1.0.0"
+authors = []
+
+[addresses]
+todolist_addr='0x730a641f14f39611418a16737bd3f5fe4bbe75a04587a8ac87f171ee99aa10a7'
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "devnet"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
